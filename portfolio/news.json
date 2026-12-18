@@ -1,42 +1,78 @@
 {
-  "updated_at": "2026-12-17T15:41:13+05:30",
+  "updated_at": "2026-12-18T15:22:57+05:30",
   "source": "The Hindu BusinessLine",
   "articles": [
     {
       "category": "Money & Banking",
-      "date": "2026-12-17",
-      "title": "Bank cash deficit hits near 2-year high on advance tax outflows",
-      "summary": "Advance tax outflows push shortfall to ₹2.85 lakh crore; RBI steps up longer-tenor infusions",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/bank-cash-deficit-hits-near-2-year-high-on-advance-tax-outflows/article71826458.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/6g4x64/article71709084.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG",
-      "image_alt": "Article image for Bank cash deficit hits near 2-year high on advance tax outflows"
+      "date": "2026-12-18",
+      "title": "RBI board takes stock of global economic outlook, domestic challenges at year-end meeting",
+      "summary": "The board also reviewed central bank departments and a draft report on banking trends and progress during 2025-26",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-board-takes-stock-of-global-economic-outlook-domestic-challenges-at-year-end-meeting/article71830327.ece",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/tp-variety/lxygl8/article71824614.ece/alternates/LANDSCAPE_1200/RBI-creates-twoGHBGTUDHO.6.jpg.jpg",
+      "image_alt": "Article image for RBI board takes stock of global economic outlook, domestic challenges at year-end meeting"
     },
     {
       "category": "Companies",
-      "date": "2026-12-17",
-      "title": "ACME Group and Japan-based Mitsubishi Gas ink pact for green methanol project",
-      "summary": "MGC to license its proprietary emethanol production technology to ACME under the collaboration while MGC secures supply for worldwide customers and markets",
-      "url": "https://www.thehindubusinessline.com/companies/acme-group-and-japan-based-mitsubishi-gas-ink-pact-for-green-methanol-project/article71826570.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/ggcery/article71826676.ece/alternates/LANDSCAPE_1200/IMG_Building_a_network_t_2_1_VPCHO6QN.jpg",
-      "image_alt": "Article image for ACME Group and Japan-based Mitsubishi Gas ink pact for green methanol project"
+      "date": "2026-12-18",
+      "title": "Former Chief Justice appointed arbitrator in Latent View–DecisionPoint acquisition dispute",
+      "summary": "A Madras High Court order names former Calcutta High Court Chief Justice T.S. Sivagnanam to hear companies’ disagreement over price",
+      "url": "https://www.thehindubusinessline.com/companies/former-chief-justice-appointed-arbitrator-in-latent-viewdecisionpoint-acquisition-dispute/article71830443.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/cko67z/article71727883.ece/alternates/LANDSCAPE_1200/BL29_Think_handshake_1.jpg",
+      "image_alt": "Article image for Former Chief Justice appointed arbitrator in Latent View–DecisionPoint acquisition dispute"
     },
     {
       "category": "Economy",
-      "date": "2026-12-17",
-      "title": "Delhivery opens 4,580 centres for walk-in bookings across India",
-      "summary": "Move extends shipping services to individuals, MSMEs and exporters; centres cover 99.5% PIN codes",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/delhivery-opens-4580-centres-for-walk-in-bookings-across-india/article71826356.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/ckceyi/article71655398.ece/alternates/LANDSCAPE_1200/IMG_BL03_delhivery_freig_2_1_399599QK.jpg",
-      "image_alt": "Article image for Delhivery opens 4,580 centres for walk-in bookings across India"
+      "date": "2026-12-18",
+      "title": "Maize crunch threatens ethanol output; distillers seek urgent policy interventions",
+      "summary": "AIDA appeals for duty-free maize imports and stock measures as prices soar and output shortfalls threaten early-year ethanol supply commitments",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/maize-crunch-threatens-ethanol-output-distillers-seek-urgent-policy-interventions/article71830419.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/sf1jp3/article71830520.ece/alternates/LANDSCAPE_1200/IMG_bl09_ethanol_5_1_00DQU94G.jpg",
+      "image_alt": "Article image for Maize crunch threatens ethanol output; distillers seek urgent policy interventions"
     },
     {
       "category": "Markets",
-      "date": "2026-12-17",
-      "title": "Artha Venture Fund II closes at ₹619 crore",
-      "summary": "Family offices account for about 80% of the fund, and almost 70% of the capital came from investors who backed Artha’s earlier funds",
-      "url": "https://www.thehindubusinessline.com/markets/artha-venture-fund-ii-closes-at-619-crore/article71826360.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/7xjgqv/article71826505.ece/alternates/LANDSCAPE_1200/PO16_Fund_raising.jpg",
-      "image_alt": "Article image for Artha Venture Fund II closes at ₹619 crore"
+      "date": "2026-12-18",
+      "title": "IndiGo shares slide on oil spike, Adani airline buzz",
+      "summary": "The decline follows a rise in crude oil prices and reports that the Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for an airline venture",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/tuvusi/article71830440.ece/alternates/LANDSCAPE_1200/2024-08-05T150513Z_524663495_RC2G99ACQI1D_RTRMADP_3_INDIGO-INDIA-AVIATION.JPG",
+      "image_alt": "Article image for IndiGo shares slide on oil spike, Adani airline buzz"
+    },
+    {
+      "category": "Policy",
+      "date": "2026-12-18",
+      "title": "Ladakh start-up policy proposes funding, procurement push to boost Himalayan cold desert businesses",
+      "summary": "Govt proposes exemptions from turnover requirements, prior experience criteria and earnest money deposit or bid security for eligible DPIIT-recognised Ladakh-based start-ups",
+      "url": "https://www.thehindubusinessline.com/economy/policy/ladakh-start-up-policy-proposes-funding-procurement-push-to-boost-himalayan-cold-desert-businesses/article71830223.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/y9eunc/article71830280.ece/alternates/LANDSCAPE_1200/IMG_Rumbak_Hike_Chigdil__6_1_8UE8RPMD.jpg",
+      "image_alt": "Article image for Ladakh start-up policy proposes funding, procurement push to boost Himalayan cold desert businesses"
+    },
+    {
+      "category": "Money & Banking",
+      "date": "2026-12-18",
+      "title": "PNB fraud case: Mumbai court declares Mehul Choksi a fugitive economic offender",
+      "summary": "The ruling follows prolonged legal proceedings and comes as the businessman remains in Belgian custody over India’s extradition request",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/pnb-fraud-case-mumbai-court-declares-mehul-choksi-a-fugitive-economic-offender/article71830156.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/nxkh6i/article71830209.ece/alternates/LANDSCAPE_1200/TH28-PTI-PNB-frG6OF806JI.3.jpg.jpg",
+      "image_alt": "Article image for PNB fraud case: Mumbai court declares Mehul Choksi a fugitive economic offender"
+    },
+    {
+      "category": "Companies",
+      "date": "2026-12-18",
+      "title": "Zee inducts 12 senior leaders, expands ‘GameChangers’ cohort",
+      "summary": "Zee expands senior leadership with 12 new GameChangers to accelerate its shift toward a tech-driven, attention-led strategy across Movies, Zee5 and Studios",
+      "url": "https://www.thehindubusinessline.com/companies/zee-inducts-12-senior-leaders-expands-gamechangers-cohort/article71830383.ece",
+      "image": "https://bl-i.thgim.com/public/companies/xapq7x/article71830381.ece/alternates/LANDSCAPE_1200/Image_Game%20Changer_Logo.jpg.jpeg",
+      "image_alt": "Article image for Zee inducts 12 senior leaders, expands ‘GameChangers’ cohort"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-18",
+      "title": "Captive, commercial mines to drive India’s coal output growth through 2031",
+      "summary": "India’s coal output is forecast to expand even as global production contracts, with captive and commercial mining expected to drive the increase.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/captive-commercial-mines-to-drive-indias-coal-output-growth-through-2031/article71830335.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/4diu0r/article71652502.ece/alternates/LANDSCAPE_1200/iStock-2230520214.jpg",
+      "image_alt": "Article image for Captive, commercial mines to drive India’s coal output growth through 2031"
     },
     {
       "category": "Policy",
@@ -49,66 +85,30 @@
     },
     {
       "category": "Money & Banking",
-      "date": "2026-12-17",
-      "title": "WazirX users bought Bitcoin dips as futures trading surged; median first trade just ₹499",
-      "summary": "The findings point to a market characterised by low-ticket entry, repeat participation and increasing use of derivatives",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/wazirx-users-bought-bitcoin-dips-as-futures-trading-surged-median-first-trade-just-499/article71826381.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/iwdcx5/article69657881.ece/alternates/LANDSCAPE_1200/WazirX-Blog.jpeg",
-      "image_alt": "Article image for WazirX users bought Bitcoin dips as futures trading surged; median first trade just ₹499"
-    },
-    {
-      "category": "Companies",
-      "date": "2026-12-17",
-      "title": "Glenmark arm receives USFDA 'Study May Proceed' notification for cancer drug ISB 2301",
-      "summary": "The notification enables Ichnos Glenmark Innovation (IGI) to advance ISB 2301 into first-in-human clinical development",
-      "url": "https://www.thehindubusinessline.com/companies/glenmark-arm-receives-usfda-study-may-proceed-notification-for-cancer-drug-isb-2301/article71826452.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/tofrke/article71826640.ece/alternates/LANDSCAPE_1200/IMG_IMG_Glenmark_Pharma__2_1_AFADT0HH.jpg",
-      "image_alt": "Article image for Glenmark arm receives USFDA 'Study May Proceed' notification for cancer drug ISB 2301"
+      "date": "2026-12-18",
+      "title": "Bank of Japan raises interest rates to 31-year high of 1.5%",
+      "summary": "The widely anticipated decision reflects the central bank’s efforts to prevent inflation from overshooting its 2 per cent target",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-japan-raises-interest-rates-to-31-year-high-of-15/article71829707.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/dn1p60/article71829730.ece/alternates/LANDSCAPE_1200/2026-12-17T094037Z_1356036022_RC2K9PAXETZS_RTRMADP_3_JAPAN-BOJ.JPG",
+      "image_alt": "Article image for Bank of Japan raises interest rates to 31-year high of 1.5%"
     },
     {
       "category": "Economy",
-      "date": "2026-12-17",
-      "title": "AI-powered hexacopter developed for personalised, data-driven crop management",
-      "summary": "Agent Harvest, the hexacopter, integrates computer vision, autonomous navigation, and real-time decision-making into a professional-grade platform",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/ai-powered-hexacopter-developed-for-personalised-data-driven-crop-management/article71826029.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/fgv2y2/article69389204.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UQQ5MMEO4_R1554732887_3_fbc54c7c-7e5c-404a-9034-b68eb5cec61b.jpg",
-      "image_alt": "Article image for AI-powered hexacopter developed for personalised, data-driven crop management"
+      "date": "2026-12-18",
+      "title": "Vadhvan Port: 5,300 fishing families in line for compensation; total payout still undisclosed",
+      "summary": "Claims will begin immediately; eligible fishing families must submit claims and documents, followed by verification before disbursement, say JNPA officials",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/vadhvan-port-5300-fishing-families-in-line-for-compensation-total-payout-still-undisclosed/article71830270.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/vi2j09/article71830455.ece/alternates/LANDSCAPE_1200/vadhvanport-image-3.jpg",
+      "image_alt": "Article image for Vadhvan Port: 5,300 fishing families in line for compensation; total payout still undisclosed"
     },
     {
       "category": "Markets",
-      "date": "2026-12-17",
-      "title": "Citi names Kaustubh Kulkarni Head of Asia South",
-      "summary": "Kulkarni to also take on newly created role of Co-Head of Asia Banking",
-      "url": "https://www.thehindubusinessline.com/markets/citi-names-kaustubh-kulkarni-head-of-asia-south/article71826395.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/u8ulr0/article71826482.ece/alternates/LANDSCAPE_1200/2026-11-25T003157Z_789780251_RC2V7IAKH60R_RTRMADP_3_CITIGROUP-VENEZUELA.JPG",
-      "image_alt": "Article image for Citi names Kaustubh Kulkarni Head of Asia South"
-    },
-    {
-      "category": "Policy",
-      "date": "2026-12-08",
-      "title": "Telangana draft textile policy targets ₹10,000 cr investment, aims at 90,000 jobs; apparel units to get extra support for hiring women",
-      "summary": "The Government has identified over 40,000 acres across multiple locations in the State for phased development specifically for the textiles and apparel sector",
-      "url": "https://www.thehindubusinessline.com/news/national/telangana-draft-textile-policy-targets-10000-cr-investment-aims-at-90000-jobs-apparel-units-to-get-extra-support-for-hiring-women/article71790038.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/g3aa0o/article71790041.ece/alternates/LANDSCAPE_1200/29mp_snippet2.jpg",
-      "image_alt": "Article image for Telangana draft textile policy targets ₹10,000 cr investment, aims at 90,000 jobs; apparel units to get extra support for hiring women"
-    },
-    {
-      "category": "Companies",
-      "date": "2026-12-17",
-      "title": "Health Canada accepts Zydus, Formycon's Keytruda biosimilar for review",
-      "summary": "The proposed cancer treatment alternative is also under regulatory review in the US, with decisions expected in both markets in 2027.",
-      "url": "https://www.thehindubusinessline.com/companies/health-canada-accepts-zydus-formycons-keytruda-biosimilar-for-review/article71826548.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/alta5v/article71740880.ece/alternates/LANDSCAPE_1200/Zydus%20Lifesciences.jpg",
-      "image_alt": "Article image for Health Canada accepts Zydus, Formycon's Keytruda biosimilar for review"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-17",
-      "title": "Tea Board to meet stakeholders over TradeForge glitches",
-      "summary": "Repeated failures delayed Kochi dust-grade auctions and heightened concerns about transparency, final sales realisations and confidence in the platform, traders said",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/tea-board-to-meet-stakeholders-over-tradeforge-glitches/article71826123.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/wk28yl/article71826199.ece/alternates/LANDSCAPE_1200/80759_15_10_2026_18_29_53_1_TEAPLANTATION.JPG",
-      "image_alt": "Article image for Tea Board to meet stakeholders over TradeForge glitches"
+      "date": "2026-12-18",
+      "title": "Sillverton Industries IPO subscribed 4 times, Svatantra Microfin issue crosses 1x on final day",
+      "summary": "Sillverton’s ₹425-crore offer drew higher bids, while the ₹2,115-crore microfinance issue crossed full subscription, with institutional demand leading",
+      "url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/meawo1/article71814193.ece/alternates/LANDSCAPE_1200/IMG_IPO__initial_public__2_1_96E05MTA.jpg",
+      "image_alt": "Article image for Sillverton Industries IPO subscribed 4 times, Svatantra Microfin issue crosses 1x on final day"
     }
   ]
 }
