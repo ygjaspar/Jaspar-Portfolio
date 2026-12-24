@@ -1,27 +1,45 @@
 {
-  "updated_at": "2026-12-23T16:02:10+05:30",
+  "updated_at": "2026-12-24T16:13:43+05:30",
   "source": "The Hindu BusinessLine",
   "articles": [
     {
       "category": "Money & Banking",
-      "date": "2026-12-23",
-      "title": "Indian Bank restores internet banking after precautionary security maintenance",
-      "summary": "The restoration comes amid recent cyber fraud incidents involving public sector lenders, including Bank of Maharashtra and Bank of India",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-restores-internet-banking-after-precautionary-security-maintenance/article71848429.ece",
-      "image": "https://bl-i.thgim.com/public/news/kodzfs/article70537830.ece/alternates/LANDSCAPE_1200/INDIAN%20BANK.jpg",
-      "image_alt": "Article image for Indian Bank restores internet banking after precautionary security maintenance"
+      "date": "2026-12-24",
+      "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
+      "summary": "Morgan Stanley said financial conditions have tightened enough to do much of the work needed by the Fed to slow growth and curb inflation",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/ox0b17/article71852293.ece/alternates/LANDSCAPE_1200/2026-12-16T044739Z_72572113_RC2KUNA3U70V_RTRMADP_3_FED-RATES-GOLDMAN-SACHS.JPG",
+      "image_alt": "Article image for Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley"
     },
     {
       "category": "Companies",
-      "date": "2026-12-23",
-      "title": "BLS International plans fresh fundraise to fuel global acquisition push",
-      "summary": "Fundraise comes amid ₹2,500 crore expansion plan targeting overseas acquisitions, government contracts and digital services",
-      "url": "https://www.thehindubusinessline.com/companies/bls-international-plans-fresh-fundraise-to-fuel-global-acquisition-push/article71848318.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/sx9u2/article71848428.ece/alternates/LANDSCAPE_1200/blsintservices_logo.jfif",
-      "image_alt": "Article image for BLS International plans fresh fundraise to fuel global acquisition push"
+      "date": "2026-12-24",
+      "title": "Scimplify targets ₹4,000 crore as it expands in advanced materials",
+      "summary": "The Bengaluru-based company works with 500 manufacturing partners and 70 scientists, while pursuing larger contracts in Japan and the US",
+      "url": "https://www.thehindubusinessline.com/companies/scimplify-targets-4000-crore-as-it-expands-in-advanced-materials/article71852194.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/nb8njv/article71852302.ece/alternates/LANDSCAPE_1200/scimplify.jpg",
+      "image_alt": "Article image for Scimplify targets ₹4,000 crore as it expands in advanced materials"
     },
     {
       "category": "Economy",
+      "date": "2026-12-24",
+      "title": "Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub",
+      "summary": "Tata Sons chairman N. Chandrasekaran announced the expansion, saying the airline would add nine long-haul and 13 short-haul international services from Mumbai",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-more-than-double-international-flights-from-mumbai-from-april-2027-strengthening-city-as-global-hub/article71852079.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/efsz2q/article71852308.ece/alternates/LANDSCAPE_1200/2026-12-24T080224Z_575811026_RC2E8LAX76RN_RTRMADP_3_AIR-INDIA-EXPANSION.JPG",
+      "image_alt": "Article image for Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-24",
+      "title": "Fintech shares slide as UPI MDR stays on hold",
+      "summary": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/gi79k/article71843642.ece/alternates/LANDSCAPE_1200/bl18-think-dc-nGEDGQFPK9.3.jpg.jpg",
+      "image_alt": "Article image for Fintech shares slide as UPI MDR stays on hold"
+    },
+    {
+      "category": "Policy",
       "date": "2026-12-23",
       "title": "India extends countervailing duty on Malaysian aluminium wire imports till June 2027",
       "summary": "The extension follows an earlier duty measure and comes amid India’s continued use of trade remedies against subsidised and dumped imports",
@@ -30,49 +48,40 @@
       "image_alt": "Article image for India extends countervailing duty on Malaysian aluminium wire imports till June 2027"
     },
     {
-      "category": "Markets",
-      "date": "2026-12-23",
-      "title": "IPO Listing Updates: Svatantra Microfin, Sillverton Industries stock ends with 2% listing gain",
-      "summary": "Svatantra Microfin, Sillverton Microfin IPO listing & share price live updates: Stay tuned to businessline for more updates",
-      "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/dmuwh9/article71844571.ece/alternates/LANDSCAPE_1200/iStock-2003934964.jpg",
-      "image_alt": "Article image for IPO Listing Updates: Svatantra Microfin, Sillverton Industries stock ends with 2% listing gain"
-    },
-    {
       "category": "Money & Banking",
-      "date": "2026-12-23",
-      "title": "Indian Bank restores netbanking services",
-      "summary": "Indian Bank’s mobile banking app (INDSMART) was functional providing uninterrupted services to customers",
-      "url": "https://www.thehindubusinessline.com/info-tech/indian-bank-restores-netbanking-services/article71844419.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/vvkv6q/article71730968.ece/alternates/LANDSCAPE_1200/INDIAN%20BANK.JPG",
-      "image_alt": "Article image for Indian Bank restores netbanking services"
+      "date": "2026-12-24",
+      "title": "Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank",
+      "summary": "The court ruled that customers’ commitment to maintain minimum average balances does not constitute consideration for banking services, removing the proposed tax demand.",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/madras-high-court-quashes-138-cr-tax-demand-on-tamilnad-mercantile-bank/article71851817.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/r863xn/article71851828.ece/alternates/LANDSCAPE_1200/9865_12_4_2023_18_44_8_1_12_04_2023_TUT_07TNFOCUSPAGE.JPG",
+      "image_alt": "Article image for Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank"
     },
     {
       "category": "Companies",
-      "date": "2026-12-23",
-      "title": "Edelweiss Fund buys Bengaluru office asset for ₹700 crore",
-      "summary": "The Grade A+ asset, located off ITPL Main Road in Whitefield, has a gross leasable area of about 5.53 lakh sq ft",
-      "url": "https://www.thehindubusinessline.com/companies/edelweiss-fund-buys-bengaluru-office-asset-for-700-crore/article71848355.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/ckjd2j/article71834753.ece/alternates/LANDSCAPE_1200/Hyderabad-recorGI8GLJB5G.3.jpg.jpg",
-      "image_alt": "Article image for Edelweiss Fund buys Bengaluru office asset for ₹700 crore"
+      "date": "2026-12-24",
+      "title": "Rewin Health eyes 1,000 hospital partnerships in three years",
+      "summary": "The company, which serves clients including NIMHANS and private hospitals like SRM and PSG, is also pursuing a $5 million fundraising round",
+      "url": "https://www.thehindubusinessline.com/companies/rewin-health-eyes-1000-hospital-partnerships-in-three-years/article71841843.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/yx2q1w/article71841842.ece/alternates/LANDSCAPE_1200/Vijay_pic_latest_HiRes.jpg",
+      "image_alt": "Article image for Rewin Health eyes 1,000 hospital partnerships in three years"
     },
     {
       "category": "Economy",
-      "date": "2026-12-23",
-      "title": "Air India Express, IndiGo to resume Saudi Arabia flights from January",
-      "summary": "Air India Express is starting flights to Dammam and Riyadh in a phased manner starting first week of January",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-express-indigo-to-resume-saudiarabia-flights-from-january/article71848072.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/oq3f9t/article71848127.ece/alternates/LANDSCAPE_1200/Audit-airports-GJCGT2LUD.4.jpg.jpg",
-      "image_alt": "Article image for Air India Express, IndiGo to resume Saudi Arabia flights from January"
+      "date": "2026-12-24",
+      "title": "Heavy workloads, lack of control keep 76% of women farmers disempowered: Study",
+      "summary": "The 2026 State of Marginal Farmers Report finds only 24% of surveyed women farmers meet the A-WEAI empowerment threshold",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/heavy-workloads-lack-of-control-keep-76-of-women-farmers-disempowered-study/article71852144.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/684h73/article71852272.ece/alternates/LANDSCAPE_1200/Sidhi%20WRI%20India.jpg",
+      "image_alt": "Article image for Heavy workloads, lack of control keep 76% of women farmers disempowered: Study"
     },
     {
       "category": "Markets",
-      "date": "2026-12-23",
-      "title": "Shriram Food Industry to launch ₹150.5-crore IPO on December 28",
-      "summary": "The rice exporter will raise funds through a fresh issue and promoter share sale, with listing scheduled for January 4.",
-      "url": "https://www.thehindubusinessline.com/markets/shriram-food-industry-to-launch-1505-crore-ipo-on-december-28/article71848424.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/d0a4x5/article71840620.ece/alternates/LANDSCAPE_1200/IMG_bl09_IPO_2_1_S392GQOA.jpg",
-      "image_alt": "Article image for Shriram Food Industry to launch ₹150.5-crore IPO on December 28"
+      "date": "2026-12-24",
+      "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
+      "summary": "Non-institutional investors drove Supreet Chemicals’ demand, while retail bids outpaced other categories for Krishna Buildspace and Sagar Defence Engineering on closing day",
+      "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/t4us2d/article71823823.ece/alternates/LANDSCAPE_1200/SEBI-extends-IPG94GLJTK2.4.jpg.jpg",
+      "image_alt": "Article image for Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through"
     },
     {
       "category": "Policy",
@@ -85,30 +94,21 @@
     },
     {
       "category": "Money & Banking",
-      "date": "2026-12-23",
-      "title": "Indian Bank restores internet banking",
-      "summary": "Disruption from early hours of December 23 resolved; mobile app INDSMART with 2.80 crore users remained functional throughout",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-restores-internet-banking/article71848243.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/y5ieqo/article71847909.ece/alternates/LANDSCAPE_1200/INDIAN%20BANK.JPG",
-      "image_alt": "Article image for Indian Bank restores internet banking"
+      "date": "2026-12-24",
+      "title": "ICICI Life Insurance’s annuity business grows 80.5% in Keralam in H1 FY27",
+      "summary": "The latest government estimate highlights stronger economic activity, with gains across industries, rising personal incomes and moderate increases in inflation indicators",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/icici-lifes-annuity-business-grows-805-in-keralam-in-h1-fy27/article71848796.ece",
+      "image": "https://bl-i.thgim.com/public/news/iezbrw/article71852019.ece/alternates/LANDSCAPE_1200/ICICI%20Life%20logo.jpg",
+      "image_alt": "Article image for ICICI Life Insurance’s annuity business grows 80.5% in Keralam in H1 FY27"
     },
     {
       "category": "Companies",
-      "date": "2026-12-23",
-      "title": "Waaree Energies’ US arm realises $38.35 million from solar sales, tax credits",
-      "summary": "Waaree Solar Americas has received the proceeds relating to its US manufacturing operations for FY 2025-26, the company said",
-      "url": "https://www.thehindubusinessline.com/companies/waaree-energies-us-arm-realises-3835-million-from-solar-sales-tax-credits/article71848287.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/7umbta/article71848395.ece/alternates/LANDSCAPE_1200/Jignesh%20Rathod.jpg",
-      "image_alt": "Article image for Waaree Energies’ US arm realises $38.35 million from solar sales, tax credits"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-23",
-      "title": "IMD Update: Isolated rainfall over Punjab, Haryana, Chandigarh from Friday; UP, Rajasthan to see showers",
-      "summary": "Heavy rain and snowfall expected in hills of North India from Friday; dense to very dense fog and thunderstorms over plains into early next week",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/widespread-snow-rain-dense-fog-as-western-disturbances-begin-to-roll/article71847805.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/j1b7t3/article71847826.ece/alternates/LANDSCAPE_1200/2026-12-23T020043Z_1090978276_RC27DPAIG09J_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL.JPG",
-      "image_alt": "Article image for IMD Update: Isolated rainfall over Punjab, Haryana, Chandigarh from Friday; UP, Rajasthan to see showers"
+      "date": "2026-12-24",
+      "title": "Smaller cities power Nykaa’s new customers",
+      "summary": "The company said it sold more than 200 million beauty and personal care products across e-commerce, quick commerce and retail stores",
+      "url": "https://www.thehindubusinessline.com/companies/smaller-cities-power-nykaas-new-customers/article71852022.ece",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-news/1uemy3/article71824628.ece/alternates/LANDSCAPE_1200/Nykaa-to-acquirGK4GUL2IV.5.jpg.jpg",
+      "image_alt": "Article image for Smaller cities power Nykaa’s new customers"
     }
   ]
 }
