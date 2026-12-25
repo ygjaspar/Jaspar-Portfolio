@@ -1,42 +1,87 @@
 {
-  "updated_at": "2026-12-24T16:13:43+05:30",
+  "updated_at": "2026-12-25T16:22:10+05:30",
   "source": "The Hindu BusinessLine",
   "articles": [
     {
       "category": "Money & Banking",
-      "date": "2026-12-24",
-      "title": "Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley",
-      "summary": "Morgan Stanley said financial conditions have tightened enough to do much of the work needed by the Fed to slow growth and curb inflation",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/fed-may-have-less-room-for-further-rate-hikes-in-2027-as-tighter-financial-conditions-cool-inflation-morgan-stanley/article71852077.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/ox0b17/article71852293.ece/alternates/LANDSCAPE_1200/2026-12-16T044739Z_72572113_RC2KUNA3U70V_RTRMADP_3_FED-RATES-GOLDMAN-SACHS.JPG",
-      "image_alt": "Article image for Fed may have less room for further rate hikes in 2027 as tighter financial conditions cool inflation: Morgan Stanley"
+      "date": "2026-12-25",
+      "title": "Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26",
+      "summary": "Meanwhile, claims settled by CGTMSE on loans in default was up about 44% at ₹4,461 crore in FY26 (₹3,101 crore in FY25)",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/average-loan-size-covered-by-cgtmse-jumps-44-to-1616-lakh-in-fy26/article71855960.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/kdxvy5/article71855971.ece/alternates/LANDSCAPE_1200/PO07_Investment_2.jpg",
+      "image_alt": "Article image for Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26"
     },
     {
       "category": "Companies",
-      "date": "2026-12-24",
-      "title": "Scimplify targets ₹4,000 crore as it expands in advanced materials",
-      "summary": "The Bengaluru-based company works with 500 manufacturing partners and 70 scientists, while pursuing larger contracts in Japan and the US",
-      "url": "https://www.thehindubusinessline.com/companies/scimplify-targets-4000-crore-as-it-expands-in-advanced-materials/article71852194.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/nb8njv/article71852302.ece/alternates/LANDSCAPE_1200/scimplify.jpg",
-      "image_alt": "Article image for Scimplify targets ₹4,000 crore as it expands in advanced materials"
+      "date": "2026-12-25",
+      "title": "GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time",
+      "summary": "Extension allows 4,150-MW imported coal station to continue operations under government framework until May 31, 2027",
+      "url": "https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/kzxqcs/article71855475.ece/alternates/LANDSCAPE_1200/2026-11-03T174541Z_1672634022_RC2BGOAWD20S_RTRMADP_3_INDIA-RENEWABLES-SUMMIT.JPG",
+      "image_alt": "Article image for GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time"
     },
     {
       "category": "Economy",
-      "date": "2026-12-24",
-      "title": "Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub",
-      "summary": "Tata Sons chairman N. Chandrasekaran announced the expansion, saying the airline would add nine long-haul and 13 short-haul international services from Mumbai",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-to-more-than-double-international-flights-from-mumbai-from-april-2027-strengthening-city-as-global-hub/article71852079.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/efsz2q/article71852308.ece/alternates/LANDSCAPE_1200/2026-12-24T080224Z_575811026_RC2E8LAX76RN_RTRMADP_3_AIR-INDIA-EXPANSION.JPG",
-      "image_alt": "Article image for Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub"
+      "date": "2026-12-25",
+      "title": "Indian exporters cautious on US tariff relief for silk, apparel, carpets",
+      "summary": "Duty-free access for goods made with US inputs also on the table; product coverage and terms remain unclear",
+      "url": "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/upqdh6/article71856153.ece/alternates/LANDSCAPE_1200/30mn_DSC_7732__2_.JPG",
+      "image_alt": "Article image for Indian exporters cautious on US tariff relief for silk, apparel, carpets"
     },
     {
       "category": "Markets",
+      "date": "2026-12-25",
+      "title": "Corporate bond issuances may not be met with adequate demand",
+      "summary": "The market is set for about ₹11.5 lakh crore in corporate bond issuance next fiscal, up 15% from ₹10 lakh crore, per Axis Mutual Fund",
+      "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/rrehi1/article71856108.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UN36TDKPD_R1577364224_2_5072e597-eb47-46fe-8d60-1741d30ddb96.jpg",
+      "image_alt": "Article image for Corporate bond issuances may not be met with adequate demand"
+    },
+    {
+      "category": "Policy",
       "date": "2026-12-24",
-      "title": "Fintech shares slide as UPI MDR stays on hold",
-      "summary": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/gi79k/article71843642.ece/alternates/LANDSCAPE_1200/bl18-think-dc-nGEDGQFPK9.3.jpg.jpg",
-      "image_alt": "Article image for Fintech shares slide as UPI MDR stays on hold"
+      "title": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
+      "summary": "The revised framework seeks to strengthen investment protections, speed up dispute resolution and attract foreign capital amid subdued net FDI inflows.",
+      "url": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/kbk1rt/article71666399.ece/alternates/LANDSCAPE_1200/iStock-1483489085.jpg",
+      "image_alt": "Article image for India approves new bilateral investment treaty model, cuts arbitration wait to one year"
+    },
+    {
+      "category": "Money & Banking",
+      "date": "2026-12-25",
+      "title": "Bank of India suspends digital banking services amid cyberattack attempts",
+      "summary": "The precautionary move follows repeated attempts to target the lender’s systems, while other banks have also reported digital security incidents",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts/article71855432.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/jt223t/article71855442.ece/alternates/LANDSCAPE_1200/bank%20of%20india%20PSB.jpg",
+      "image_alt": "Article image for Bank of India suspends digital banking services amid cyberattack attempts"
+    },
+    {
+      "category": "Companies",
+      "date": "2026-12-25",
+      "title": "Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth",
+      "summary": "Energy solutions seen growing fastest at over 20%; company eyes higher international share and remains open to acquisitions",
+      "url": "https://www.thehindubusinessline.com/companies/greaves-cotton-targets-5000-crore-core-revenue-by-2030-with-16-18-annual-growth/article71855750.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/gvdom2/article69431841.ece/alternates/LANDSCAPE_1200/IMG_Greaves-Cotton-_GV0B_2_1_QPDOTNS7.jpg",
+      "image_alt": "Article image for Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth"
+    },
+    {
+      "category": "Economy",
+      "date": "2026-12-25",
+      "title": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
+      "summary": "Labour availability is one of the biggest challenges facing the industry",
+      "url": "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece",
+      "image": "https://bl-i.thgim.com/public/news/yj00x2/article71855897.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%2015.28.55.jpeg",
+      "image_alt": "Article image for Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-25",
+      "title": "Straive files draft papers for ₹3,000-cr IPO",
+      "summary": "The proposed IPO is entirely an OFS by EQT, with no fresh issue component, according to the draft red herring prospectus filed with SEBI.",
+      "url": "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/s30s20/article71855913.ece/alternates/LANDSCAPE_1200/iStock-1492867823.jpg",
+      "image_alt": "Article image for Straive files draft papers for ₹3,000-cr IPO"
     },
     {
       "category": "Policy",
@@ -50,65 +95,20 @@
     {
       "category": "Money & Banking",
       "date": "2026-12-24",
-      "title": "Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank",
-      "summary": "The court ruled that customers’ commitment to maintain minimum average balances does not constitute consideration for banking services, removing the proposed tax demand.",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/madras-high-court-quashes-138-cr-tax-demand-on-tamilnad-mercantile-bank/article71851817.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/r863xn/article71851828.ece/alternates/LANDSCAPE_1200/9865_12_4_2023_18_44_8_1_12_04_2023_TUT_07TNFOCUSPAGE.JPG",
-      "image_alt": "Article image for Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank"
+      "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
+      "summary": "The central bank said it is boosting awareness through its e-BAAT programs and campaigns on safe digital payments to prevent sharing PINs, OTPs, and passwords",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rising-payment-fraud-rbi-asks-banks-non-banks-to-run-campaigns-on-safe-digital-payments/article71853305.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/osg9qv/article71849232.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG",
+      "image_alt": "Article image for Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments"
     },
     {
       "category": "Companies",
-      "date": "2026-12-24",
-      "title": "Rewin Health eyes 1,000 hospital partnerships in three years",
-      "summary": "The company, which serves clients including NIMHANS and private hospitals like SRM and PSG, is also pursuing a $5 million fundraising round",
-      "url": "https://www.thehindubusinessline.com/companies/rewin-health-eyes-1000-hospital-partnerships-in-three-years/article71841843.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/yx2q1w/article71841842.ece/alternates/LANDSCAPE_1200/Vijay_pic_latest_HiRes.jpg",
-      "image_alt": "Article image for Rewin Health eyes 1,000 hospital partnerships in three years"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-24",
-      "title": "Heavy workloads, lack of control keep 76% of women farmers disempowered: Study",
-      "summary": "The 2026 State of Marginal Farmers Report finds only 24% of surveyed women farmers meet the A-WEAI empowerment threshold",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/heavy-workloads-lack-of-control-keep-76-of-women-farmers-disempowered-study/article71852144.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/684h73/article71852272.ece/alternates/LANDSCAPE_1200/Sidhi%20WRI%20India.jpg",
-      "image_alt": "Article image for Heavy workloads, lack of control keep 76% of women farmers disempowered: Study"
-    },
-    {
-      "category": "Markets",
-      "date": "2026-12-24",
-      "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-      "summary": "Non-institutional investors drove Supreet Chemicals’ demand, while retail bids outpaced other categories for Krishna Buildspace and Sagar Defence Engineering on closing day",
-      "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/t4us2d/article71823823.ece/alternates/LANDSCAPE_1200/SEBI-extends-IPG94GLJTK2.4.jpg.jpg",
-      "image_alt": "Article image for Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through"
-    },
-    {
-      "category": "Policy",
-      "date": "2026-12-22",
-      "title": "Govt mulling policy changes in CGHS: Union Health Minister J P Nadda",
-      "summary": "At present, approximately 42 lakh beneficiaries are covered by CGHS in 80 cities nationwide, with plans to expand into more cities to improve accessibility of services",
-      "url": "https://www.thehindubusinessline.com/economy/policy/govt-mulling-policy-changes-in-cghs-union-health-minister-j-p-nadda/article71844489.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/86by6p/article71844517.ece/alternates/LANDSCAPE_1200/20261222077L.jpg",
-      "image_alt": "Article image for Govt mulling policy changes in CGHS: Union Health Minister J P Nadda"
-    },
-    {
-      "category": "Money & Banking",
-      "date": "2026-12-24",
-      "title": "ICICI Life Insurance’s annuity business grows 80.5% in Keralam in H1 FY27",
-      "summary": "The latest government estimate highlights stronger economic activity, with gains across industries, rising personal incomes and moderate increases in inflation indicators",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/icici-lifes-annuity-business-grows-805-in-keralam-in-h1-fy27/article71848796.ece",
-      "image": "https://bl-i.thgim.com/public/news/iezbrw/article71852019.ece/alternates/LANDSCAPE_1200/ICICI%20Life%20logo.jpg",
-      "image_alt": "Article image for ICICI Life Insurance’s annuity business grows 80.5% in Keralam in H1 FY27"
-    },
-    {
-      "category": "Companies",
-      "date": "2026-12-24",
-      "title": "Smaller cities power Nykaa’s new customers",
-      "summary": "The company said it sold more than 200 million beauty and personal care products across e-commerce, quick commerce and retail stores",
-      "url": "https://www.thehindubusinessline.com/companies/smaller-cities-power-nykaas-new-customers/article71852022.ece",
-      "image": "https://bl-i.thgim.com/public/todays-paper/tp-news/1uemy3/article71824628.ece/alternates/LANDSCAPE_1200/Nykaa-to-acquirGK4GUL2IV.5.jpg.jpg",
-      "image_alt": "Article image for Smaller cities power Nykaa’s new customers"
+      "date": "2026-12-25",
+      "title": "Cars24 eyes ₹40,000 crore revenue by FY31 as India’s used-car market accelerates",
+      "summary": "Company targets over 40% annual growth, banking on financing, vehicle ownership services and regulatory reforms to accelerate expansion ahead of its proposed IPO",
+      "url": "https://www.thehindubusinessline.com/companies/cars24-eyes-40000-crore-revenue-by-fy31-as-used-car-market-shifts-into-fast-lane/article71852108.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/f8idc/article71852110.ece/alternates/LANDSCAPE_1200/shivansshu.jpg",
+      "image_alt": "Article image for Cars24 eyes ₹40,000 crore revenue by FY31 as India’s used-car market accelerates"
     }
   ]
 }
