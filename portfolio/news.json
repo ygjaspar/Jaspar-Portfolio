@@ -1,42 +1,87 @@
 {
-  "updated_at": "2026-12-25T16:22:10+05:30",
+  "updated_at": "2026-12-26T15:53:24+05:30",
   "source": "The Hindu BusinessLine",
   "articles": [
     {
       "category": "Money & Banking",
-      "date": "2026-12-25",
-      "title": "Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26",
-      "summary": "Meanwhile, claims settled by CGTMSE on loans in default was up about 44% at ₹4,461 crore in FY26 (₹3,101 crore in FY25)",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/average-loan-size-covered-by-cgtmse-jumps-44-to-1616-lakh-in-fy26/article71855960.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/kdxvy5/article71855971.ece/alternates/LANDSCAPE_1200/PO07_Investment_2.jpg",
-      "image_alt": "Article image for Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26"
+      "date": "2026-12-26",
+      "title": "Customers paid, loans repaid, but banks fail to close the loop: RBI study identifies recurring service gaps",
+      "summary": "An analysis of 1,08,178 customer-won complaints in 2025-26 found five recurring service failures, making up 30.7% of the cases and revealing gaps after financial transactions",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/customers-paid-loans-repaid-but-banks-fail-to-close-the-loop-rbi-study-identifies-recurring-service-gaps/article71858685.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/z355bq/article71858821.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG",
+      "image_alt": "Article image for Customers paid, loans repaid, but banks fail to close the loop: RBI study identifies recurring service gaps"
     },
     {
       "category": "Companies",
       "date": "2026-12-25",
-      "title": "GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time",
-      "summary": "Extension allows 4,150-MW imported coal station to continue operations under government framework until May 31, 2027",
-      "url": "https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/kzxqcs/article71855475.ece/alternates/LANDSCAPE_1200/2026-11-03T174541Z_1672634022_RC2BGOAWD20S_RTRMADP_3_INDIA-RENEWABLES-SUMMIT.JPG",
-      "image_alt": "Article image for GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time"
+      "title": "Tata Trusts seeks amendment to suits against Tata Sons",
+      "summary": "Tata Trusts had sought a restraint on board approvals in case of split vote between trust-nominated directors",
+      "url": "https://www.thehindubusinessline.com/companies/tata-trusts-seeks-amendment-to-suits-against-tata-sons/article71856725.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/5azixc/article71856763.ece/alternates/LANDSCAPE_1200/2026-08-13T083733Z_1662734801_RC2CIAAZINJR_RTRMADP_3_TATA-SONS-CHAIRMAN-TATA-TRUSTS.JPG",
+      "image_alt": "Article image for Tata Trusts seeks amendment to suits against Tata Sons"
     },
     {
       "category": "Economy",
+      "date": "2026-12-26",
+      "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+      "summary": "EY said in its report that the government would need to maintain a balance between expenditure priorities, public investment and debt reduction while continuing its medium-term fiscal consolidation efforts",
+      "url": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/aodopk/article71858771.ece/alternates/LANDSCAPE_1200/BL31_Think_rupee.jpg",
+      "image_alt": "Article image for India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-26",
+      "title": "Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB",
+      "summary": "The details of redemption, embedded options and charges related to the issuance are also yet to be determined",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/7z44u/article71858763.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U9H7QJ3EL_R1601572883_0_fc787982-1631-4e2c-bc58-1f9fa5833287.jpg",
+      "image_alt": "Article image for Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB"
+    },
+    {
+      "category": "Policy",
       "date": "2026-12-25",
-      "title": "Indian exporters cautious on US tariff relief for silk, apparel, carpets",
-      "summary": "Duty-free access for goods made with US inputs also on the table; product coverage and terms remain unclear",
-      "url": "https://www.thehindubusinessline.com/economy/indian-exporters-cautious-on-us-tariff-relief-for-silk-apparel-carpets/article71856003.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/upqdh6/article71856153.ece/alternates/LANDSCAPE_1200/30mn_DSC_7732__2_.JPG",
-      "image_alt": "Article image for Indian exporters cautious on US tariff relief for silk, apparel, carpets"
+      "title": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
+      "summary": "The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors",
+      "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/gm1v1k/article71857135.ece/alternates/LANDSCAPE_1200/PMUY-LPG-refillGSBGVE0AK.3.jpg.jpg",
+      "image_alt": "Article image for Gujarat launches maiden CGD policy, targets LPG-free housing societies"
+    },
+    {
+      "category": "Money & Banking",
+      "date": "2026-12-26",
+      "title": "To boost capital adequacy, Utkarsh Bank to sell bad loans, securitise LAP receivables",
+      "summary": "USFB is planning to put on the block stressed assets, including Microfinance Institution (MFI) loans, aggregating ₹315.07 crore",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/to-boost-capital-adequacy-utkarsh-bank-to-sell-bad-loans-securitise-lap-receivables/article71858736.ece",
+      "image": "https://bl-i.thgim.com/public/news/qk03bj/article67070312.ece/alternates/LANDSCAPE_1200/utkarsh.jpg",
+      "image_alt": "Article image for To boost capital adequacy, Utkarsh Bank to sell bad loans, securitise LAP receivables"
+    },
+    {
+      "category": "Companies",
+      "date": "2026-12-25",
+      "title": "From ‘Work From Hospital’ to paid sabbaticals, India Inc rewrites workplace rules in 2026",
+      "summary": "More than 500 Indian organisations surveyed in WTW’s Benefits Trends Survey said they planned to significantly increase flexibility and choice in employee benefits over the following one to two years",
+      "url": "https://www.thehindubusinessline.com/companies/from-work-from-hospital-to-paid-sabbaticals-india-inc-rewrites-workplace-rules-in-2026/article71856688.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/h18c3e/article71856718.ece/alternates/LANDSCAPE_1200/IMG_iStock-2157387196_2_1_4QGTT18B.jpg",
+      "image_alt": "Article image for From ‘Work From Hospital’ to paid sabbaticals, India Inc rewrites workplace rules in 2026"
+    },
+    {
+      "category": "Economy",
+      "date": "2026-12-26",
+      "title": "GMR Hyd Intl Airport crosses 100-destination milestone",
+      "summary": "GMR Hyderabad Airport reaches 102 destinations across 19 countries, adding Tashkent, Solapur, Jewar, Phuket, Malé, Bangkok, and new partners flyadeal and Centrum Air",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/gmr-hyd-intl-airport-crosses-100-destination-milestone/article71858689.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/wbdkpm/article71858752.ece/alternates/LANDSCAPE_1200/IMG_hy11GMR_Hyd_Intl_Air_2_1_0A92QIH8.jpg",
+      "image_alt": "Article image for GMR Hyd Intl Airport crosses 100-destination milestone"
     },
     {
       "category": "Markets",
       "date": "2026-12-25",
-      "title": "Corporate bond issuances may not be met with adequate demand",
-      "summary": "The market is set for about ₹11.5 lakh crore in corporate bond issuance next fiscal, up 15% from ₹10 lakh crore, per Axis Mutual Fund",
-      "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/rrehi1/article71856108.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UN36TDKPD_R1577364224_2_5072e597-eb47-46fe-8d60-1741d30ddb96.jpg",
-      "image_alt": "Article image for Corporate bond issuances may not be met with adequate demand"
+      "title": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+      "summary": "Driven by diesel demand, private consumption and infrastructure growth",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/rrhza7/article71856755.ece/alternates/LANDSCAPE_1200/bl16-Think1-MaiGPSG0BAC6.5.jpg.jpg",
+      "image_alt": "Article image for India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC"
     },
     {
       "category": "Policy",
@@ -50,65 +95,20 @@
     {
       "category": "Money & Banking",
       "date": "2026-12-25",
-      "title": "Bank of India suspends digital banking services amid cyberattack attempts",
-      "summary": "The precautionary move follows repeated attempts to target the lender’s systems, while other banks have also reported digital security incidents",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts/article71855432.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/jt223t/article71855442.ece/alternates/LANDSCAPE_1200/bank%20of%20india%20PSB.jpg",
-      "image_alt": "Article image for Bank of India suspends digital banking services amid cyberattack attempts"
+      "title": "The Latest Home Loan Interest Rates: Oct 30, 2026",
+      "summary": "The Latest Home Loan Interest Rates: Oct 30, 2026",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/the-latest-home-loan-interest-rates-oct-30-2026/article64808517.ece",
+      "image": "https://www.thehindubusinessline.com/theme/images/og-image.png",
+      "image_alt": "Article image for The Latest Home Loan Interest Rates: Oct 30, 2026"
     },
     {
       "category": "Companies",
       "date": "2026-12-25",
-      "title": "Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth",
-      "summary": "Energy solutions seen growing fastest at over 20%; company eyes higher international share and remains open to acquisitions",
-      "url": "https://www.thehindubusinessline.com/companies/greaves-cotton-targets-5000-crore-core-revenue-by-2030-with-16-18-annual-growth/article71855750.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/gvdom2/article69431841.ece/alternates/LANDSCAPE_1200/IMG_Greaves-Cotton-_GV0B_2_1_QPDOTNS7.jpg",
-      "image_alt": "Article image for Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-25",
-      "title": "Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian",
-      "summary": "Labour availability is one of the biggest challenges facing the industry",
-      "url": "https://www.thehindubusinessline.com/economy/tiruppur-exports-to-us-eu-markets-may-grow-15-20-in-three-years-tea-president-km-subramanian/article71855709.ece",
-      "image": "https://bl-i.thgim.com/public/news/yj00x2/article71855897.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%2015.28.55.jpeg",
-      "image_alt": "Article image for Tiruppur exports to US, EU markets may grow 15-20% in three years: TEA President KM Subramanian"
-    },
-    {
-      "category": "Markets",
-      "date": "2026-12-25",
-      "title": "Straive files draft papers for ₹3,000-cr IPO",
-      "summary": "The proposed IPO is entirely an OFS by EQT, with no fresh issue component, according to the draft red herring prospectus filed with SEBI.",
-      "url": "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/s30s20/article71855913.ece/alternates/LANDSCAPE_1200/iStock-1492867823.jpg",
-      "image_alt": "Article image for Straive files draft papers for ₹3,000-cr IPO"
-    },
-    {
-      "category": "Policy",
-      "date": "2026-12-23",
-      "title": "India extends countervailing duty on Malaysian aluminium wire imports till June 2027",
-      "summary": "The extension follows an earlier duty measure and comes amid India’s continued use of trade remedies against subsidised and dumped imports",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-countervailing-duty-on-malaysian-aluminium-wire-imports-till-june-2027/article71848299.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/awcmfa/article71848407.ece/alternates/LANDSCAPE_1200/2026-06-30T060236Z_476400289_RC264MA55RK8_RTRMADP_3_COPPER-ALUMINIUM-SUBSTITUTION.JPG",
-      "image_alt": "Article image for India extends countervailing duty on Malaysian aluminium wire imports till June 2027"
-    },
-    {
-      "category": "Money & Banking",
-      "date": "2026-12-24",
-      "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
-      "summary": "The central bank said it is boosting awareness through its e-BAAT programs and campaigns on safe digital payments to prevent sharing PINs, OTPs, and passwords",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/rising-payment-fraud-rbi-asks-banks-non-banks-to-run-campaigns-on-safe-digital-payments/article71853305.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/osg9qv/article71849232.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG",
-      "image_alt": "Article image for Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments"
-    },
-    {
-      "category": "Companies",
-      "date": "2026-12-25",
-      "title": "Cars24 eyes ₹40,000 crore revenue by FY31 as India’s used-car market accelerates",
-      "summary": "Company targets over 40% annual growth, banking on financing, vehicle ownership services and regulatory reforms to accelerate expansion ahead of its proposed IPO",
-      "url": "https://www.thehindubusinessline.com/companies/cars24-eyes-40000-crore-revenue-by-fy31-as-used-car-market-shifts-into-fast-lane/article71852108.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/f8idc/article71852110.ece/alternates/LANDSCAPE_1200/shivansshu.jpg",
-      "image_alt": "Article image for Cars24 eyes ₹40,000 crore revenue by FY31 as India’s used-car market accelerates"
+      "title": "AI could be the smartphone of new era, says Anand Mahindra",
+      "summary": "The tech industry isn’t disappearing but being challenged to reinvent itself, Mahindra said.",
+      "url": "https://www.thehindubusinessline.com/info-tech/ai-could-be-the-smartphone-of-new-era-says-anand-mahindra/article71856181.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/kz8t4n/article71856594.ece/alternates/LANDSCAPE_1200/AI-an-acceleratG0MFCL3JD.3.jpg.jpg",
+      "image_alt": "Article image for AI could be the smartphone of new era, says Anand Mahindra"
     }
   ]
 }
