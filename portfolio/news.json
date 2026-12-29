@@ -1,27 +1,90 @@
 {
-  "updated_at": "2026-12-28T17:28:21+05:30",
+  "updated_at": "2026-12-29T16:52:44+05:30",
   "source": "The Hindu BusinessLine",
   "articles": [
     {
       "category": "Money & Banking",
-      "date": "2026-12-28",
-      "title": "Standard Chartered’s online banking hit by outages across Asia",
-      "summary": "“Our investigations thus far have found that the issue is not security-related,” Standard Chartered said in a statement.",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/standard-chartereds-online-banking-hit-by-outages-across-asia/article71864743.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/55xpuw/article71864893.ece/alternates/LANDSCAPE_1200/2026-11-26T112108Z_317695436_RC2MJV9CQ3XE_RTRMADP_3_STANCHART-CRYPTO-SECURITY.JPG",
-      "image_alt": "Article image for Standard Chartered’s online banking hit by outages across Asia"
+      "date": "2026-12-29",
+      "title": "Recovery rate of dues from NPAs for lenders under the Insolvency and Bankruptcy Code (IBC) channel declines: RBI report",
+      "summary": "The recovery rate (non-performing assets accounts recovered as a percentage of amount involved) under the IBC channel declined to 19.9% in FY26 against 36.6% in FY25",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/recovery-rate-of-dues-from-npas-for-lenders-under-the-insolvency-and-bankruptcy-code-ibcchannel-declines-rbi-report/article71868429.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/yfjq04/article71000583.ece/alternates/LANDSCAPE_1200/IBC.jpg",
+      "image_alt": "Article image for Recovery rate of dues from NPAs for lenders under the Insolvency and Bankruptcy Code (IBC) channel declines: RBI report"
     },
     {
       "category": "Companies",
-      "date": "2026-12-28",
-      "title": "Demand remains resilient despite high fares: Akasa Air CEO Vinay Dube",
-      "summary": "New loyalty programme Akasa Elevate as key move shaping the year ahead says Akasa Air CEO",
-      "url": "https://www.thehindubusinessline.com/news/demand-remains-resilient-despite-high-fares-akasa-air-ceo-vinay-dube/article71864888.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/uuogtw/article71864895.ece/alternates/LANDSCAPE_1200/Vinay%20Dube_Founder_Managing%20Director%20and%20CEO_%20Akasa%20Air1%201.jpg",
-      "image_alt": "Article image for Demand remains resilient despite high fares: Akasa Air CEO Vinay Dube"
+      "date": "2026-12-29",
+      "title": "Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyres factory",
+      "summary": "The new production line, scheduled to commence operations in the third quarter of 2028, will add 1.7 million tyres annually",
+      "url": "https://www.thehindubusinessline.com/companies/yokohama-to-invest-1000-crore-in-vizag-to-expand-passenger-car-tyres-factory/article71868373.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/z8nqmj/article71868398.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UID69DN1R_R1565278228_0_d32c6f9f-bdfc-42f5-ad06-1ab15b886d6a.jpg",
+      "image_alt": "Article image for Yokohama to invest ₹1,000 crore in Vizag to expand passenger car tyres factory"
     },
     {
       "category": "Economy",
+      "date": "2026-12-29",
+      "title": "Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026",
+      "summary": "Elevated Saudi contract prices and winter demand are adding to the burden on oil marketing companies, which sell domestic LPG cylinders below market-determined rates",
+      "url": "https://www.thehindubusinessline.com/companies/monthly-lpg-under-recovery-rises-32-to-339-per-cylinder-in-november-may-hit-370-in-december-2026/article71867900.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/njccdh/article71867957.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000180B.jpg",
+      "image_alt": "Article image for Monthly LPG under-recovery rises 32% to ₹339 per cylinder in November; may hit ₹370 in December 2026"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-29",
+      "title": "ASK Private Wealth urges greater selectivity in 2027",
+      "summary": "Report: “2027: Growth demands greater selectivity” by CIO Somnath Mukherjee and Sr. Dir. Dipankar Mitra favors quality midcaps and select smallcaps",
+      "url": "https://www.thehindubusinessline.com/markets/ask-private-wealth-urges-greater-selectivity-in-2027/article71868408.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/r6bb2c/article71868430.ece/alternates/LANDSCAPE_1200/ask_private_wealth_logo.jfif",
+      "image_alt": "Article image for ASK Private Wealth urges greater selectivity in 2027"
+    },
+    {
+      "category": "Policy",
+      "date": "2026-12-29",
+      "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end",
+      "summary": "While smartphones continue to be the poster boy of electronics production in India, the rest of the segment is also catching up fast",
+      "url": "https://www.thehindubusinessline.com/economy/policy/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-billion-by-fy27-end/article71867729.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/hu4ro5/article71867782.ece/alternates/LANDSCAPE_1200/IMG_iStock-505970566_2_1_7TGVH3M6.jpg",
+      "image_alt": "Article image for Policies put electronics sector in top gear in 2026, exports to cross $60 billion by FY27-end"
+    },
+    {
+      "category": "Money & Banking",
+      "date": "2026-12-29",
+      "title": "Govt rules out comprehensive regulatory framework for crypto exchanges",
+      "summary": "The minister noted that crypto assets, including stablecoins, are unregulated in India",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/govt-rules-out-comprehensive-regulatory-framework-for-crypto-exchanges/article71868226.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/p1msub/article71868246.ece/alternates/LANDSCAPE_1200/IMG_PO12_Bitcoin_2_1_NG8VCD11.jpg",
+      "image_alt": "Article image for Govt rules out comprehensive regulatory framework for crypto exchanges"
+    },
+    {
+      "category": "Companies",
+      "date": "2026-12-29",
+      "title": "Trade deal to lift Himadri Speciality’s US export volumes by 15-20% on tariff certainty, says CMD",
+      "summary": "Choudhary says for the company, which is India’s largest speciality carbon black maker, new-generation businesses are targeted to reach Rs ₹30,000 crore in revenue in about six years",
+      "url": "https://www.thehindubusinessline.com/companies/trade-deal-to-lift-himadri-specialitys-us-export-volumes-by-15-20-on-tariff-certainty-says-cmd/article71868227.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/riswdh/article71868377.ece/alternates/LANDSCAPE_1200/IMG_Cmd_Ceo_new_1_2_1_1HGMLRKG.jpg",
+      "image_alt": "Article image for Trade deal to lift Himadri Speciality’s US export volumes by 15-20% on tariff certainty, says CMD"
+    },
+    {
+      "category": "Economy",
+      "date": "2026-12-29",
+      "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+      "summary": "“One Indian seafarer tragically lost his life after sustaining injuries in the attack. The remaining 16 Indian seafarers are safe,” the Ministry of External Affairs (MEA) said in a statement.",
+      "url": "https://www.thehindubusinessline.com/news/indian-sailor-killed-in-attack-on-commercial-vessel-in-strait-of-hormuz/article71868137.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/xlhc96/article71868191.ece/alternates/LANDSCAPE_1200/2026-12-22T164309Z_1674772802_RC2VCPARND3R_RTRMADP_3_IRAN-CRISIS-HORMUZ.JPG",
+      "image_alt": "Article image for Indian sailor killed in attack on commercial vessel in Strait of Hormuz"
+    },
+    {
+      "category": "Markets",
+      "date": "2026-12-29",
+      "title": "Sensex today | Stock Market Highlights: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
+      "summary": "Sensex, Nifty, Share Prices HIGHLIGHTS: Market benchmark indices Sensex and Nifty close in red on Tuesday as rising crude oil prices, rupee depreciation, and elevated US Treasury yields weigh investor sentiments",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/5z284n/article71843906.ece/alternates/LANDSCAPE_1200/PO19_Market_crash.jpg",
+      "image_alt": "Article image for Sensex today | Stock Market Highlights: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields"
+    },
+    {
+      "category": "Policy",
       "date": "2026-12-28",
       "title": "Govt says 18 airports under UDAN do not have scheduled flights now",
       "summary": "Also, 191 UDAN routes have been discontinued after completion of the three-year viability gap funding provided by the government",
@@ -30,85 +93,22 @@
       "image_alt": "Article image for Govt says 18 airports under UDAN do not have scheduled flights now"
     },
     {
-      "category": "Markets",
-      "date": "2026-12-28",
-      "title": "Ceigall India gets shareholders nod to raise ₹1,000 crore",
-      "summary": "The proposed fundraising will provide the company with financial flexibility to support its growth plans and capital requirements",
-      "url": "https://www.thehindubusinessline.com/markets/ceigall-india-gets-shareholders-nod-to-raise-1000-crore/article71864638.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/kte1k0/article71845430.ece/alternates/LANDSCAPE_1200/IMG_bl16_rupee_pic_4_1_V5FNIGST.jpg",
-      "image_alt": "Article image for Ceigall India gets shareholders nod to raise ₹1,000 crore"
-    },
-    {
       "category": "Money & Banking",
-      "date": "2026-12-28",
-      "title": "ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity",
-      "summary": "ASSOCHAM urged banks, the RBI, and the government to strengthen cybersecurity, protect customers, and bolster confidence in digital finance",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/assocham-urges-rbi-govt-banks-to-unite-on-banking-cybersecurity/article71864530.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/z9yjhm/article71864767.ece/alternates/LANDSCAPE_1200/Cyber-attacks-oGDNH05QOQ.4.jpg.jpg",
-      "image_alt": "Article image for ASSOCHAM urges RBI, govt, banks to unite on banking cybersecurity"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-28",
-      "title": "Vizhinjam port gets dedicated land acquisition unit to fast-track projects",
-      "summary": "The dedicated unit is expected to accelerate the acquisition process",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/vizhinjam-port-gets-dedicated-land-acquisition-unit-to-fast-track-projects/article71864773.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/c3ekjd/article71864820.ece/alternates/LANDSCAPE_1200/PTI10_25_2026_000279B.jpg",
-      "image_alt": "Article image for Vizhinjam port gets dedicated land acquisition unit to fast-track projects"
-    },
-    {
-      "category": "Markets",
-      "date": "2026-12-28",
-      "title": "Sensex today | Stock Market Highlights: Sensex rises 340 pts, Nifty ends at 25,390 in choppy year-end trade",
-      "summary": "Sensex, Nifty, Share Prices Highlights: Indian shares reversed early losses to close higher on ​Monday, bucking a broader Asian selloff triggered by fresh US ‌curbs on China's access to advanced AI chips.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/o3s9h3/article71851321.ece/alternates/LANDSCAPE_1200/iStock-1479266884.jpg",
-      "image_alt": "Article image for Sensex today | Stock Market Highlights: Sensex rises 340 pts, Nifty ends at 25,390 in choppy year-end trade"
-    },
-    {
-      "category": "Policy",
-      "date": "2026-12-28",
-      "title": "Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre",
-      "summary": "In a written reply to an unstarred question on December 28, the Ministry of Statistics and Programme Implementation lists nine major reasons for delays in sanctioning and completing projects under the scheme",
-      "url": "https://www.thehindubusinessline.com/news/land-disputes-poor-monitoring-inter-agency-coordination-delays-stall-mplads-works-centre/article71864668.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/k9pqgu/article71828062.ece/alternates/LANDSCAPE_1200/06th-PHUKAN-PolGBNGT7ASP.3.jpg.jpg",
-      "image_alt": "Article image for Land disputes, poor monitoring, inter-agency coordination delays stall MPLADS works: Centre"
-    },
-    {
-      "category": "Money & Banking",
-      "date": "2026-12-28",
-      "title": "Loan disbursal under PM Surya Ghar hits ₹49,863 crore",
-      "summary": "According to PMSG: MBY data, a total of 31,28,892 loans have been sanctioned across the system, of which 24,85,650 loans worth ₹43,917.7 crore have been fully disbursed",
-      "url": "https://www.thehindubusinessline.com/money-and-banking/loan-disbursal-under-pm-surya-ghar-hits-49863-crore/article71864420.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/rgj4qc/article71795779.ece/alternates/LANDSCAPE_1200/PO19_Piggy.jpg",
-      "image_alt": "Article image for Loan disbursal under PM Surya Ghar hits ₹49,863 crore"
+      "date": "2026-12-29",
+      "title": "RBI’s rate reversal puts borrowers under pressure, while depositors may gain as 2027 approaches",
+      "summary": "Rising inflation has prompted a policy shift, with lending and deposit rates beginning to reflect the central bank’s tighter monetary stance",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-rate-reversal-puts-borrowers-under-pressure-while-depositors-may-gain-as-2027-approaches/article71868028.ece",
+      "image": "https://bl-i.thgim.com/public/todays-paper/tp-opinion/kyv8qt/article69433012.ece/alternates/LANDSCAPE_1200/Right-response_GITE7QKM6.1.jpg.jpg",
+      "image_alt": "Article image for RBI’s rate reversal puts borrowers under pressure, while depositors may gain as 2027 approaches"
     },
     {
       "category": "Companies",
-      "date": "2026-12-28",
-      "title": "Job postings rise 17% in 2026; early-career demand outpaces experienced roles: Apna",
-      "summary": "Tier 1 cities continued to account for 65% of job postings, while demand in Tier 2 cities grew 19.4%",
-      "url": "https://www.thehindubusinessline.com/companies/job-postings-rise-17-in-2026-early-career-demand-outpaces-experienced-roles-apna/article71864622.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/4ltwmx/article71864630.ece/alternates/LANDSCAPE_1200/IMG_CCI_UDHindu_KSL_UCJ7_4_1_43A91NHD.jpg",
-      "image_alt": "Article image for Job postings rise 17% in 2026; early-career demand outpaces experienced roles: Apna"
-    },
-    {
-      "category": "Economy",
-      "date": "2026-12-28",
-      "title": "Growth of factory output dipped sharply to 2.8% in November",
-      "summary": "The moderation in growth is partly attributable to the shift in the festive calendar and the consequent reduction in the number of effective working days during the month November 2026",
-      "url": "https://www.thehindubusinessline.com/economy/growth-of-factory-output-dipped-sharply-to-28-in-november/article71864768.ece",
-      "image": "https://bl-i.thgim.com/public/incoming/ijqmp9/article70998766.ece/alternates/LANDSCAPE_1200/PTI04_15_2026_000345A.jpg",
-      "image_alt": "Article image for Growth of factory output dipped sharply to 2.8% in November"
-    },
-    {
-      "category": "Markets",
-      "date": "2026-12-28",
-      "title": "Anjali Labtech share price & IPO listing Highlights: Anjali LabTech shares soar 50% in strong market debut; end at ₹830 on BSE",
-      "summary": "Anjali Labtech IPO listing today, Anjali Labtech share price Highlights: Anjali Labtech Limited made a strong stock market debut on December 28 after its ₹1,100-crore initial public offering received an overall subscription of 103.27 times. The issue attracted more than 65 lakh applications, with the QIB portion subscribed 226.58 times.",
-      "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece",
-      "image": "https://bl-i.thgim.com/public/markets/n4epm/article71852732.ece/alternates/LANDSCAPE_1200/Anjali-labtech-logo%201.jpg",
-      "image_alt": "Article image for Anjali Labtech share price & IPO listing Highlights: Anjali LabTech shares soar 50% in strong market debut; end at ₹830 on BSE"
+      "date": "2026-12-29",
+      "title": "Adani Foundation plans longevity, personalised healthcare centre in Gujarat; IISc partnership also on cards",
+      "summary": "Two MoUs are expected at the Vibrant Gujarat Global Summit 2027 to attract investment and build an ecosystem for healthy ageing, preventive healthcare, and wellness technology",
+      "url": "https://www.thehindubusinessline.com/companies/adani-foundation-plans-longevity-personalised-healthcare-centre-in-gujarat-iisc-partnership-also-on-cards/article71868314.ece",
+      "image": "https://bl-i.thgim.com/public/incoming/8j9brk/article71868348.ece/alternates/LANDSCAPE_1200/1630641517156.jfif",
+      "image_alt": "Article image for Adani Foundation plans longevity, personalised healthcare centre in Gujarat; IISc partnership also on cards"
     }
   ]
 }
